@@ -1,0 +1,200 @@
+# name: skilly88
+# description: "A new Flutter project."
+
+# publish_to: "none" # Remove this line if you wish to publish to pub.dev
+
+# version: 1.0.0+1
+
+# environment:
+#   sdk: ^3.9.0
+
+# dependencies:
+#   flutter:
+#     sdk: flutter
+
+#   # The following adds the Cupertino Icons font to your application.
+#   # Use with the CupertinoIcons class for iOS style icons.
+#   cupertino_icons: ^1.0.8
+#   google_fonts: ^8.0.2
+#   internet_connection_checker: ^1.0.0+1
+#   cached_network_image: ^3.4.1
+#   path: ^1.9.0
+#   dio: ^5.8.0+1
+#   intl: ^0.20.2
+#   google_nav_bar: ^5.0.7
+#   loading_animation_widget: ^1.3.0
+#   url_launcher: ^6.2.5
+#   connectivity_plus: ^5.0.2
+#   in_app_purchase: ^3.1.13
+#   in_app_purchase_storekit: ^0.3.6+7
+#   pinput: ^6.0.2
+#   in_app_purchase_android: ^0.3.0+18
+#   upgrader: ^12.5.0
+#   flutter_screenutil: ^5.9.3
+#   flutter_secure_storage: ^10.0.0
+#   hive_flutter: ^1.1.0
+#   riverpod: ^3.2.1
+#   riverpod_generator: ^4.0.3
+#   flutter_hooks: ^0.21.3+1
+#   fpdart: ^1.2.0
+#   go_router: ^17.1.0
+#   get: ^4.7.3
+#   image_picker: ^1.2.1
+#   flutter_svg: ^2.2.4
+#   carousel_slider: ^5.1.2
+#   shared_preferences: ^2.5.4
+#   shimmer: ^3.0.0
+#   logger: ^2.6.2
+#   signature: ^5.5.0
+#   http: ^1.6.0
+#   fluttertoast: ^9.0.0
+#   web_socket_channel: ^3.0.3
+#   google_maps_flutter: ^2.17.0
+#   geolocator: ^14.0.2
+
+
+
+
+# dev_dependencies:
+#   flutter_launcher_icons:
+# flutter_launcher_icons:
+#   android: true
+#   ios: true
+#   image_path: "assets/logo.png"
+#   flutter_test:
+#     sdk: flutter
+#   flutter_lints: ^6.0.0
+
+
+
+
+# flutter:
+#   uses-material-design: true
+
+#   assets:
+#     - assets/images/
+#     - assets/icons/
+#     - assets/cove_logo.png
+
+#   # An image asset can refer to one or more resolution-specific "variants", see
+#   # https://flutter.dev/to/resolution-aware-images
+
+#   # For details regarding adding assets from package dependencies, see
+#   # https://flutter.dev/to/asset-from-package
+
+#   # To add custom fonts to your application, add a fonts section here,
+#   # in this "flutter" section. Each entry in this list should have a
+#   # "family" key with the font family name, and a "fonts" key with a
+#   # list giving the asset and other descriptors for the font. For
+#   # example:
+#   # fonts:
+#   #   - family: Schyler
+#   #     fonts:
+#   #       - asset: fonts/Schyler-Regular.ttf
+#   #       - asset: fonts/Schyler-Italic.ttf
+#   #         style: italic
+#   #   - family: Trajan Pro
+#   #     fonts:
+#   #       - asset: fonts/TrajanPro.ttf
+#   #       - asset: fonts/TrajanPro_Bold.ttf
+#   #         weight: 700
+#   #
+#   # For details regarding fonts from package dependencies,
+#   # see https://flutter.dev/to/font-from-package
+
+
+
+
+
+
+
+
+
+
+
+
+
+name: skilly88
+description: "A new Flutter project."
+
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  google_fonts: ^8.0.2
+  internet_connection_checker: ^1.0.0+1
+  cached_network_image: ^3.4.1
+  path: ^1.9.0
+  dio: ^5.8.0+1
+  intl: ^0.20.2
+  google_nav_bar: ^5.0.7
+  loading_animation_widget: ^1.3.0
+  url_launcher: ^6.2.5
+  connectivity_plus: ^5.0.2
+  in_app_purchase: ^3.1.13
+  in_app_purchase_storekit: ^0.3.6+7
+  pinput: ^6.0.2
+  in_app_purchase_android: ^0.3.0+18
+  upgrader: ^12.5.0
+  flutter_screenutil: ^5.9.3
+  flutter_secure_storage: ^10.0.0
+  hive_flutter: ^1.1.0
+  riverpod: ^3.2.1
+  riverpod_generator: ^4.0.3
+  flutter_hooks: ^0.21.3+1
+  fpdart: ^1.2.0
+  go_router: ^17.1.0
+  get: ^4.7.3
+  image_picker: ^1.2.1
+  flutter_svg: ^2.2.4
+  carousel_slider: ^5.1.2
+  shared_preferences: ^2.5.4
+  shimmer: ^3.0.0
+  logger: ^2.6.2
+  signature: ^5.5.0
+  http: ^1.6.0
+  fluttertoast: ^9.0.0
+  web_socket_channel: ^3.0.3
+  google_maps_flutter: ^2.17.0
+  geolocator: ^14.0.2
+  phone_numbers_parser: ^8.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+
+  # foreground image (your logo)
+  image_path: "assets/logo.png"
+
+
+
+  min_sdk_android: 21
+  remove_alpha_ios: true
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/logo.png
+
+
+
+
+
+
+
