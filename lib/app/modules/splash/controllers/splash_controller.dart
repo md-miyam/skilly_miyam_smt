@@ -1,10 +1,16 @@
+import 'dart:async';
+
 import 'package:get/get.dart';
+
 import '../../../core/service/storage/secure/storage.dart';
 import '../../../routes/app_pages.dart';
 
 class SplashController extends GetxController {
   // CONFIG
   static const Duration splashDuration = Duration(seconds: 2);
+
+  // TIMER
+  Timer? _timer;
 
   // LIFECYCLE
   @override
@@ -15,6 +21,7 @@ class SplashController extends GetxController {
 
   @override
   void onClose() {
+    _timer?.cancel();
     super.onClose();
   }
 
@@ -25,14 +32,20 @@ class SplashController extends GetxController {
 
   // TIMER
   void _startTimer() {
-    Future.delayed(splashDuration, () => _navigateToNextScreen());
+    _timer = Timer(
+      splashDuration,
+      _navigateToNextScreen,
+    );
   }
 
   // NAVIGATION
   Future<void> _navigateToNextScreen() async {
-    final token = await SecureStorageService().get(SecureStorageService.token);
+    final token = await SecureStorageService().get(
+      SecureStorageService.token,
+    );
+
     if (token != null && token.isNotEmpty) {
-      Get.offAllNamed(Routes.HOME);
+      Get.offAllNamed(Routes.BOTTOM_NEV);
       return;
     }
 

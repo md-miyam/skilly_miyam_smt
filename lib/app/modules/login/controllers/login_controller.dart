@@ -33,6 +33,7 @@ class LoginController extends GetxController {
       });
 
       final responseMap = ApiResponseHelper.asMap(response);
+
       if (responseMap == null) {
         AppSnackBar.error(ApiResponseHelper.fallbackMessage);
         return;
@@ -45,7 +46,7 @@ class LoginController extends GetxController {
       if (isSuccess && token != null && token.isNotEmpty) {
         await SecureStorageService().set(SecureStorageService.token, token);
         AppSnackBar.show(message: message, isSuccess: true);
-        navigateToHome();
+        navigateToBottomNav();
         return;
       }
 
@@ -63,8 +64,8 @@ class LoginController extends GetxController {
     Get.offAllNamed(Routes.ROLE_SELECTION);
   }
 
-  void navigateToHome() {
-    Get.offAllNamed(Routes.HOME);
+  void navigateToBottomNav() {
+    Get.offAllNamed(Routes.BOTTOM_NEV);
   }
 
   @override

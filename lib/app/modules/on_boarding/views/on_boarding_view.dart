@@ -2,7 +2,6 @@ import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:skilly88/app/core/const/app_colors.dart';
 import 'package:skilly88/app/core/global/spacing.dart';
-
 import '../controllers/on_boarding_controller.dart';
 import '../widgets/onboarding_action_button.dart';
 import '../widgets/onboarding_logo.dart';

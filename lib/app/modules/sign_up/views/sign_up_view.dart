@@ -87,7 +87,7 @@ class SignUpView extends GetView<SignUpController> {
 
             // verticalSpacing(200),
             SizedBox(
-              height: Get.height * .15,
+              height: Get.height * .12,
             ),
             // Already have an account? Sign In
             CustomRichText(

@@ -23,8 +23,6 @@ class ForgotPassEmailView extends GetView<ForgotPassEmailController> {
       backgroundColor: AppColors.getLightGrayColor(context),
       body: Stack(
         children: [
-          // CustomBackButton
-          Positioned(left: 16.w, top: 40.h, child: CustomBackButton()),
           SingleChildScrollView(
             child: Column(
               children: [
@@ -91,6 +89,8 @@ class ForgotPassEmailView extends GetView<ForgotPassEmailController> {
               ],
             ),
           ),
+          // CustomBackButton
+          Positioned(left: 16.w, top: 40.h, child: const CustomBackButton()),
         ],
       ),
     );

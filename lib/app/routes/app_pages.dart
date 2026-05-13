@@ -1,5 +1,7 @@
 import 'package:get/get.dart';
 
+import '../modules/bottom_nev/bindings/bottom_nev_binding.dart';
+import '../modules/bottom_nev/views/bottom_nev_view.dart';
 import '../modules/forgot_new_pass/bindings/forgot_new_pass_binding.dart';
 import '../modules/forgot_new_pass/views/forgot_new_pass_view.dart';
 import '../modules/forgot_pass_email/bindings/forgot_pass_email_binding.dart';
@@ -12,6 +14,8 @@ import '../modules/login/bindings/login_binding.dart';
 import '../modules/login/views/login_view.dart';
 import '../modules/on_boarding/bindings/on_boarding_binding.dart';
 import '../modules/on_boarding/views/on_boarding_view.dart';
+import '../modules/professional/bindings/professional_binding.dart';
+import '../modules/professional/views/professional_view.dart';
 import '../modules/profile/bindings/profile_binding.dart';
 import '../modules/profile/views/profile_view.dart';
 import '../modules/role_selection/bindings/role_selection_binding.dart';
@@ -92,6 +96,16 @@ class AppPages {
       name: _Paths.FORGOT_NEW_PASS,
       page: () => const ForgotNewPassView(),
       binding: ForgotNewPassBinding(),
+    ),
+    GetPage(
+      name: _Paths.BOTTOM_NEV,
+      page: () => const BottomNevView(),
+      binding: BottomNevBinding(),
+    ),
+    GetPage(
+      name: _Paths.PROFESSIONAL,
+      page: () => const ProfessionalView(),
+      binding: ProfessionalBinding(),
     ),
   ];
 }

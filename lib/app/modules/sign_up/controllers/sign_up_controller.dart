@@ -60,7 +60,6 @@ class SignUpController extends GetxController {
         );
         return;
       }
-
       AppSnackBar.show(message: message, isSuccess: false);
     } finally {
       isLoading.value = false;

@@ -8,10 +8,7 @@ class ApiResponseHelper {
     return null;
   }
 
-  static String message(
-    Map<String, dynamic>? response, {
-    String fallback = fallbackMessage,
-  }) {
+  static String message(Map<String, dynamic>? response, {String fallback = fallbackMessage,}) {
     final msg = response?["message"]?.toString();
     if (msg != null && msg.isNotEmpty) return msg;
     return fallback;

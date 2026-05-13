@@ -15,6 +15,8 @@ abstract class Routes {
   static const FORGOT_PASS_EMAIL = _Paths.FORGOT_PASS_EMAIL;
   static const FORGOT_VERIFY_OTP = _Paths.FORGOT_VERIFY_OTP;
   static const FORGOT_NEW_PASS = _Paths.FORGOT_NEW_PASS;
+  static const BOTTOM_NEV = _Paths.BOTTOM_NEV;
+  static const PROFESSIONAL = _Paths.PROFESSIONAL;
 }
 
 abstract class _Paths {
@@ -31,4 +33,6 @@ abstract class _Paths {
   static const FORGOT_PASS_EMAIL = '/forgot-pass-email';
   static const FORGOT_VERIFY_OTP = '/forgot-verify-otp';
   static const FORGOT_NEW_PASS = '/forgot-new-pass';
+  static const BOTTOM_NEV = '/bottom-nev';
+  static const PROFESSIONAL = '/professional';
 }
